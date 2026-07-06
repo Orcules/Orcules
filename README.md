@@ -45,13 +45,15 @@ Currently based in Munich, Germany and open to **Automation / Gen AI Engineer** 
 
 ### 📌 Featured Projects
 
+Two platforms, plus an automation suite covering the full creative pipeline — **copy → static creatives → video**:
+
 | Project | What it does | Stack |
 |---|---|---|
 | **[AI Video Foundry](https://github.com/Orcules/ai-video-foundry)** | Turns a text prompt into a finished short-form marketing video via multi-AI orchestration (Gemini, Veo, Kling, ElevenLabs, Suno) with review checkpoints, failover & cost tracking. | Python, FastAPI, Supabase, GCS, Docker |
 | **[ClaritX](https://github.com/Orcules/claritx)** | Full-stack AI stock-analysis & portfolio platform — evidence-based LLM verdicts, portfolio builder, AI ranking, auto SEO content. | React, FastAPI, AWS Lambda, Postgres, Stripe |
-| **[Ad Copy Compliance AI](https://github.com/Orcules/ad-copy-compliance-ai)** | Generates platform-specific ad copy with built-in regulatory compliance checks and multi-language (incl. RTL) support. | Python, Flask, GPT-4o, Google Sheets |
-| **[Competitor Video Remaker](https://github.com/Orcules/competitor-video-remaker)** | Recreates a competitor's video for a new market/language while keeping the product pixel-perfect, using GPT-4o Vision. | Python, GPT-4o Vision, ffmpeg, ElevenLabs |
-| **[Photoshop Creative Automation](https://github.com/Orcules/photoshop-creative-automation)** | Batch-generates ad creatives by driving Adobe Photoshop via COM from Google Sheets specs + AI images. | Python, Photoshop COM, Flask, GCS |
+| **[Ad Copy Compliance AI](https://github.com/Orcules/ad-copy-compliance-ai)** | **Copy (text):** generates platform-specific ad copy with regulatory compliance checks in 6+ languages (incl. RTL). | Python, Flask, gpt-4o-mini, Google Sheets |
+| **[Photoshop Creative Automation](https://github.com/Orcules/photoshop-creative-automation)** | **Static creatives (image):** batch-renders on-brand ad images at scale by driving Adobe Photoshop via COM from Google Sheets specs. | Python, Photoshop COM, Flask, GCS |
+| **[Competitor Video Remaker](https://github.com/Orcules/competitor-video-remaker)** | **Video:** recreates a competitor's video for a new market/language while keeping the product pixel-perfect, using GPT-4o Vision. | Python, GPT-4o Vision, ffmpeg, ElevenLabs |
 
 ---
 
