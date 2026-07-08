@@ -50,7 +50,7 @@ Two platforms, plus an automation suite covering the full creative pipeline — 
 | Project | What it does | Stack |
 |---|---|---|
 | **[AI Video Foundry](https://github.com/Orcules/ai-video-foundry)** | Turns a text prompt into a finished short-form marketing video via multi-AI orchestration (Gemini, Veo, Kling, ElevenLabs, Suno) with review checkpoints, failover & cost tracking. | Python, FastAPI, Supabase, GCS, Docker |
-| **[ClaritX](https://github.com/Orcules/claritx)** | Full-stack AI stock-analysis & portfolio platform — evidence-based LLM verdicts, portfolio builder, AI ranking, auto SEO content. | React, FastAPI, AWS Lambda, Postgres, Stripe |
+| **[AI Stock Analysis Platform](https://github.com/Orcules/ai-stock-analysis-platform)** | Full-stack AI stock-analysis & portfolio platform — evidence-based LLM verdicts, portfolio builder, AI ranking, auto SEO content. | React, FastAPI, AWS Lambda, Postgres, Stripe |
 | **[Ad Copy Compliance AI](https://github.com/Orcules/ad-copy-compliance-ai)** | **Copy (text):** generates platform-specific ad copy with regulatory compliance checks in 6+ languages (incl. RTL). | Python, Flask, gpt-4o-mini, Google Sheets |
 | **[Photoshop Creative Automation](https://github.com/Orcules/photoshop-creative-automation)** | **Static creatives (image):** batch-renders on-brand ad images at scale by driving Adobe Photoshop via COM from Google Sheets specs. | Python, Photoshop COM, Flask, GCS |
 | **[Competitor Video Remaker](https://github.com/Orcules/competitor-video-remaker)** | **Video:** recreates a competitor's video for a new market/language while keeping the product pixel-perfect, using GPT-4o Vision. | Python, GPT-4o Vision, ffmpeg, ElevenLabs |
